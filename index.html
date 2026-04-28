@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wonka Delights | Cake Design & Magnums</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --wonka-purple: #6b21a8;
+            --wonka-gold: #fbbf24;
+            --wonka-pink: #db2777;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fdf2f8;
+        }
+        .font-wonka {
+            font-family: 'Luckiest+Guy', cursive;
+            letter-spacing: 2px;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #6b21a8 0%, #db2777 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        .wonka-border {
+            border: 4px solid var(--wonka-gold);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header / Hero Section -->
+    <header class="gradient-bg text-white py-16 px-4 text-center shadow-2xl relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <!-- Cercles décoratifs type confettis -->
+            <div class="absolute top-10 left-10 w-20 h-20 bg-yellow-300 rounded-full"></div>
+            <div class="absolute bottom-10 right-20 w-32 h-32 bg-pink-400 rounded-full"></div>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-wonka text-yellow-300 drop-shadow-lg mb-4">Wonka Delights</h1>
+        <p class="text-xl md:text-2xl font-light italic">"Où chaque bouchée est un pur moment de joie"</p>
+    </header>
+
+    <!-- Catalogue Section -->
+    <section id="catalogue" class="py-16 container mx-auto px-4">
+        <h2 class="text-4xl font-wonka text-center text-purple-800 mb-12">Le Catalogue</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Cake Design -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl card-hover wonka-border">
+                <div class="h-80 bg-gray-200 flex items-center justify-center relative">
+                    <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?q=80&w=1000&auto=format&fit=crop" alt="Cake Design Fantaisiste" class="object-cover w-full h-full">
+                    <div class="absolute bottom-0 left-0 right-0 bg-purple-900/70 text-white p-4">
+                        <h3 class="text-xl font-wonka">Cake Design Magique</h3>
+                    </div>
+                </div>
+            </div>
+            <!-- Magnum Cakes (Mise à jour avec votre chemin local) -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl card-hover wonka-border">
+                <div class="h-80 bg-gray-200 flex items-center justify-center relative">
+                    <img src="magnum cake.jpeg" alt="Magnum Cake" class="object-cover w-full h-full" onerror="this.src='https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=1000&auto=format&fit=crop';">
+                    <div class="absolute bottom-0 left-0 right-0 bg-pink-700/70 text-white p-4">
+                        <h3 class="text-xl font-wonka">Magnum Cakes Dorés</h3>
+                    </div>
+                </div>
+            </div>
+            <!-- Cupcakes -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl card-hover wonka-border">
+                <div class="h-80 bg-gray-200 flex items-center justify-center relative">
+                    <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?q=80&w=1000&auto=format&fit=crop" alt="Cupcakes Enchantés" class="object-cover w-full h-full">
+                    <div class="absolute bottom-0 left-0 right-0 bg-yellow-600/70 text-white p-4">
+                        <h3 class="text-xl font-wonka">Cupcakes Enchantés</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarifs Section -->
+    <section id="tarifs" class="py-16 bg-purple-900 text-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-4xl font-wonka text-center text-yellow-300 mb-12 italic">Nos Tarifs de Rêve</h2>
+            <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-inner">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span>8 personnes (1 niveau)</span>
+                        <span class="font-bold text-yellow-300 text-xl">500 dhs</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span>10 personnes (1 niveau)</span>
+                        <span class="font-bold text-yellow-300 text-xl">600 dhs</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span>15 personnes (1 ou 2 niveaux)</span>
+                        <span class="font-bold text-yellow-300 text-xl">850 dhs</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span>20 personnes (1 ou 2 niveaux)</span>
+                        <span class="font-bold text-yellow-300 text-xl">1100 dhs</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span>25 personnes (1 ou 2 niveaux)</span>
+                        <span class="font-bold text-yellow-300 text-xl">1350 dhs</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span>30 personnes (1 ou 2 niveaux)</span>
+                        <span class="font-bold text-yellow-300 text-xl">1650 dhs</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span>35 personnes (2 niveaux)</span>
+                        <span class="font-bold text-yellow-300 text-xl">1900 dhs</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span>40 personnes (2 ou 3 niveaux)</span>
+                        <span class="font-bold text-yellow-300 text-xl">2200 dhs</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span>45 personnes (3 niveaux)</span>
+                        <span class="font-bold text-yellow-300 text-xl">2450 dhs</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span>50 personnes (3 niveaux)</span>
+                        <span class="font-bold text-yellow-300 text-xl">2750 dhs</span>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-6 text-center text-sm italic text-gray-300">*Les prix peuvent varier selon la complexité du design personnalisé.</p>
+        </div>
+    </section>
+
+    <!-- À propos Section -->
+    <section id="a-propos" class="py-16 container mx-auto px-4 max-w-5xl">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1000&auto=format&fit=crop" alt="Cuisine Créative" class="rounded-3xl shadow-2xl wonka-border rotate-2">
+            </div>
+            <div class="md:w-1/2 text-center md:text-left">
+                <h2 class="text-4xl font-wonka text-purple-800 mb-6">À propos de nous</h2>
+                <p class="text-lg leading-relaxed mb-4">
+                    Inspirés par la magie de Willy Wonka, nous transformons vos rêves les plus sucrés en réalité. 
+                    Situés au cœur de Rabat, nous sommes spécialisés dans le <strong>Cake Design</strong> artistique et les 
+                    <strong>Magnum Cakes</strong> gourmands.
+                </p>
+                <p class="text-lg leading-relaxed">
+                    Chaque création est une pièce unique, conçue pour apporter de la joie à vos célébrations et émerveiller vos invités, 
+                    tant par le regard que par les papilles.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer class="bg-gray-900 text-white py-12 px-4 mt-8 border-t-8 border-yellow-400">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 text-center md:text-left">
+            <div>
+                <h3 class="text-2xl font-wonka text-yellow-300 mb-4">Nous Trouver</h3>
+                <p class="flex items-center justify-center md:justify-start gap-2 mb-2">
+                    <svg class="w-6 h-6 text-pink-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                    Quartier Agdal, Rue Oued Sebou, Rabat 10090, Maroc
+                </p>
+                <p class="flex items-center justify-center md:justify-start gap-2">
+                    <svg class="w-6 h-6 text-pink-500" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                    +212 5 37 72 91 34
+                </p>
+            </div>
+            <div>
+                <h3 class="text-2xl font-wonka text-yellow-300 mb-4">Heures d'Ouverture</h3>
+                <p>Lundi - Samedi : 09h00 - 19h00</p>
+                <p>Dimanche : Fermé (Uniquement sur commande spéciale)</p>
+            </div>
+        </div>
+        <div class="mt-12 text-center border-t border-gray-800 pt-8">
+            <p class="text-gray-500 text-sm italic">© 2026 Wonka Delights Rabat. Créateur de bonheur sucré.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
